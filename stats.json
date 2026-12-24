@@ -1,23 +1,15 @@
 {
-  "generated_at": "2026-12-23T22:46:09.025775+00:00",
+  "generated_at": "2026-12-24T05:45:38.713012+00:00",
   "zone": "openplaninteriordevelopment.co.uk",
   "range_days": 30,
   "totals": {
-    "requests": 2556,
-    "pageViews": 481,
-    "uniques": 159,
-    "threats": 67,
-    "bytes": 2295430
+    "requests": 2238,
+    "pageViews": 492,
+    "uniques": 158,
+    "threats": 63,
+    "bytes": 2146244
   },
   "days": [
-    {
-      "date": "2026-11-24",
-      "requests": 345,
-      "pageViews": 3,
-      "uniques": 5,
-      "threats": 4,
-      "bytes": 183284
-    },
     {
       "date": "2026-11-25",
       "requests": 345,
@@ -204,11 +196,11 @@
     },
     {
       "date": "2026-12-20",
-      "requests": 63,
+      "requests": 60,
       "pageViews": 30,
       "uniques": 15,
       "threats": 0,
-      "bytes": 75945
+      "bytes": 74440
     },
     {
       "date": "2026-12-21",
@@ -233,6 +225,14 @@
       "uniques": 3,
       "threats": 0,
       "bytes": 58499
+    },
+    {
+      "date": "2026-12-24",
+      "requests": 30,
+      "pageViews": 14,
+      "uniques": 4,
+      "threats": 0,
+      "bytes": 35603
     }
   ]
 }
